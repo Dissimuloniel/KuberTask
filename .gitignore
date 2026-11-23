@@ -1,0 +1,12 @@
+students.yaml
+k8s/students.yaml
+*.kubeconfig
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
