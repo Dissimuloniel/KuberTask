@@ -1,4 +1,4 @@
-# Kubernetes: библиотека (учебное задание)
+# Kubernetes: библиотека
 Ресурсы: `Deployment/library-app`, `StatefulSet/library-postgres`, два Service для PostgreSQL (обычный и headless), `Service/library-app`, `Secret/library-db-secret`, PVC, создаваемый через `volumeClaimTemplates` StatefulSet.
 
 ## Подготовка
@@ -17,7 +17,7 @@ kubectl port-forward -n <namespace> service/library-app 8000:8000
 ```
 После `port-forward` открыть http://localhost:8000/ и http://localhost:8000/docs. Если локальный порт 8000 занят Docker Compose, остановить Compose или использовать `8001:8000`.
 
-## Проверка по заданию
+## Проверка
 ```powershell
 kubectl get pods,svc,pvc -n <namespace>
 kubectl get endpointslices -n <namespace> -l kubernetes.io/service-name=library-app
