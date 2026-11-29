@@ -2,6 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: library-postgres-headless
+  namespace: pochekunin
 spec:
   clusterIP: None
   selector:
@@ -15,6 +16,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: library-postgres
+  namespace: pochekunin
 spec:
   type: ClusterIP
   selector:
@@ -28,6 +30,7 @@ apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: library-postgres
+  namespace: pochekunin
 spec:
   serviceName: library-postgres-headless
   replicas: 1

@@ -1,5 +1,7 @@
 students.yaml
 k8s/students.yaml
+twc-ambitious-cepheus-config.yaml
+k8s/twc-ambitious-cepheus-config.yaml
 *.kubeconfig
 .env
 .env.*
@@ -10,3 +12,6 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+# Database backups
+*.dump
+*.sql
