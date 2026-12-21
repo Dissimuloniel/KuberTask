@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: library-config
+  namespace: pochekunin
+data:
+  POSTGRES_DB: "library_db"
+  POSTGRES_USER: "postgres"
+  POSTGRES_HOST: "library-postgres"
+  POSTGRES_PORT: "5432"
