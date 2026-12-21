@@ -22,7 +22,7 @@ spec:
             - 'until pg_isready -h library-postgres -p 5432 -U postgres -d library_db; do echo "Waiting for PostgreSQL"; sleep 3; done'
       containers:
         - name: app
-          image: alexeypochekunin/library-app:1.0
+          image: alexeypochekunin/library-app:1.1
           imagePullPolicy: Always
           ports:
             - containerPort: 8000

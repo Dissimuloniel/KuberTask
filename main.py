@@ -169,7 +169,6 @@ def home():
 <header>
   <div class="header-inner">
     <h1>Библиотека</h1>
-    <p style="margin-top:10px;font-size:13px">Для технической документации: <a class="api-link" href="/docs">API</a></p>
   </div>
 </header>
 <main>
@@ -232,7 +231,7 @@ def home():
       </section>
     </div>
   </div>
-  <footer>Система учёта книг · Данные сохраняются в PostgreSQL</footer>
+  <footer>Система учёта книг</footer>
 </main>
 <script>
   const $ = (id) => document.getElementById(id);

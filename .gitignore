@@ -1,5 +1,6 @@
 students.yaml
 k8s/students.yaml
+k8s/students (2).yaml
 twc-ambitious-cepheus-config.yaml
 k8s/twc-ambitious-cepheus-config.yaml
 *.kubeconfig
