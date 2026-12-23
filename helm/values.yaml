@@ -1,0 +1,16 @@
+app:
+  repository: alexeypochekunin/library-app
+  tag: "1.1"
+  replicas: 1
+  port: 8000
+  servicePort: 8000
+postgres:
+  image: postgres:17
+  replicas: 1
+  host: library-postgres
+  port: 5432
+  database: library_db
+  user: postgres
+  storageClass: local-path
+  storage: 1Gi
+existingSecret: library-db-secret

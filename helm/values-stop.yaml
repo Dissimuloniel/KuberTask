@@ -1,0 +1,4 @@
+app:
+  replicas: 0
+postgres:
+  replicas: 0
